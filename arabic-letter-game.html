@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>لعبة الحروف العربية</title>
+
+<style>
+body{
+font-family: Arial;
+text-align:center;
+background:#e0f2fe;
+margin:0;
+padding:20px;
+}
+h1{
+color:#0369a1;
+}
+.container{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+.shape{
+padding:20px;
+font-size:40px;
+background:white;
+border:3px dashed #0369a1;
+border-radius:15px;
+cursor:grab;
+width:100px;
+}
+.word{
+padding:20px;
+font-size:30px;
+background:white;
+border:3px solid #f97316;
+border-radius:15px;
+width:170px;
+min-height:100px;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+.correct{
+background:#86efac;
+}
+.wrong{
+background:#fecaca;
+}
+hr{
+margin:70px 0;
+border:1px solid #94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎮 لعبة الحروف العربية</h1>
+
+<!-- ==================== -->
+<!-- تمرين حرف الباء -->
+<h2>🔤 حرف الباء</h2>
+<p>اسحب شكل الباء إلى الكلمة المناسبة</p>
+
+<div class="container">
+<div class="shape" draggable="true" data-pos="begin">بـ</div>
+<div class="shape" draggable="true" data-pos="middle">ـبـ</div>
+<div class="shape" draggable="true" data-pos="end">ب</div>
+</div>
+
+<div class="container">
+<div class="word" data-pos="begin">بيت</div>
+<div class="word" data-pos="middle">حبل</div>
+<div class="word" data-pos="end">كتاب</div>
+</div>
+
+<hr>
+
+<!-- ==================== -->
+<!-- تمرين حرف الفاء القديم -->
+<h2>🔤 حرف الفاء</h2>
+<p>اسحب شكل الفاء إلى الكلمة المناسبة</p>
+
+<div class="container">
+<div class="shape" draggable="true" data-pos="beginF">فـ</div>
+<div class="shape" draggable="true" data-pos="middleF">ـفـ</div>
+<div class="shape" draggable="true" data-pos="endF">ـف</div>
+</div>
+
+<div class="container">
+<div class="word" data-pos="beginF">فيل</div>
+<div class="word" data-pos="middleF">ضفدع</div>
+<div class="word" data-pos="endF">كف</div>
+</div>
+
+<hr>
+
+<!-- ==================== -->
+<!-- تمرين حرف الحاء -->
+<h2>🔤 حرف الحاء</h2>
+<p>اسحب شكل الحاء إلى الكلمة المناسبة</p>
+
+<div class="container">
+<div class="shape" draggable="true" data-pos="beginH">حـ</div>
+<div class="shape" draggable="true" data-pos="middleH">ـحـ</div>
+<div class="shape" draggable="true" data-pos="endH">ـح</div>
+</div>
+
+<div class="container">
+<div class="word" data-pos="beginH">حمار</div>
+<div class="word" data-pos="middleH">صحن</div>
+<div class="word" data-pos="endH">رابح</div>
+</div>
+
+<hr>
+
+<!-- ==================== -->
+<!-- تمرين حرف الميم -->
+<h2>🔤 حرف الميم</h2>
+<p>اسحب شكل الميم إلى الكلمة المناسبة</p>
+
+<div class="container">
+<div class="shape" draggable="true" data-pos="beginM">مـ</div>
+<div class="shape" draggable="true" data-pos="middleM">ـمـ</div>
+<div class="shape" draggable="true" data-pos="endM">ـم</div>
+</div>
+
+<div class="container">
+<div class="word" data-pos="beginM">ملح</div>
+<div class="word" data-pos="middleM">قمر</div>
+<div class="word" data-pos="endM">قلم</div>
+</div>
+
+<hr>
+
+<!-- ==================== -->
+<!-- تمرين حرف السين -->
+<h2>🔤 حرف السين</h2>
+<p>اسحب شكل السين إلى الكلمة المناسبة</p>
+
+<div class="container">
+<div class="shape" draggable="true" data-pos="beginS">سـ</div>
+<div class="shape" draggable="true" data-pos="middleS">ـسـ</div>
+<div class="shape" draggable="true" data-pos="endS">ـس</div>
+</div>
+
+<div class="container">
+<div class="word" data-pos="beginS">سيارة</div>
+<div class="word" data-pos="middleS">نسر</div>
+<div class="word" data-pos="endS">شمس</div>
+</div>
+
+<hr>
+
+<!-- ==================== -->
+<!-- تمرين حرف العين -->
+<h2>🔤 حرف العين</h2>
+<p>اسحب شكل العين إلى الكلمة المناسبة</p>
+
+<div class="container">
+<div class="shape" draggable="true" data-pos="beginA">عـ</div>
+<div class="shape" draggable="true" data-pos="middleA">ـعـ</div>
+<div class="shape" draggable="true" data-pos="endA">ـع</div>
+</div>
+
+<div class="container">
+<div class="word" data-pos="beginA">عين</div>
+<div class="word" data-pos="middleA">سعيد</div>
+<div class="word" data-pos="endA">اصبع</div>
+</div>
+
+<hr>
+
+<!-- ==================== -->
+<!-- تمرين حرف اللام -->
+<h2>🔤 حرف اللام</h2>
+<p>اسحب شكل اللام إلى الكلمة المناسبة</p>
+
+<div class="container">
+<div class="shape" draggable="true" data-pos="beginL">لـ</div>
+<div class="shape" draggable="true" data-pos="middleL">ـلـ</div>
+<div class="shape" draggable="true" data-pos="endL">ـل</div>
+</div>
+
+<div class="container">
+<div class="word" data-pos="beginL">ليمون</div>
+<div class="word" data-pos="middleL">حلم</div>
+<div class="word" data-pos="endL">علم</div>
+</div>
+
+<script>
+let dragged;
+
+document.querySelectorAll(".shape").forEach(shape=>{
+shape.addEventListener("dragstart",()=>{
+dragged=shape;
+});
+});
+
+document.querySelectorAll(".word").forEach(word=>{
+
+word.addEventListener("dragover",(e)=>{
+e.preventDefault();
+});
+
+word.addEventListener("drop",()=>{
+
+let shape = dragged.innerText;
+let wordText = word.innerText;
+
+if(dragged.dataset.pos == word.dataset.pos){
+
+word.classList.add("correct");
+
+word.innerHTML = `
+<div>
+<div>${wordText}</div>
+<div style="font-size:35px;margin-top:10px;color:#0369a1">${shape}</div>
+</div>
+`;
+
+}else{
+
+word.classList.add("wrong");
+
+setTimeout(()=>{
+word.classList.remove("wrong");
+},500);
+
+}
+
+});
+
+});
+</script>
+
+</body>
+</html>
